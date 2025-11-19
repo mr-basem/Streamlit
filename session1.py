@@ -12,3 +12,4 @@ if st.button("Click me"):
     st.info("Button clicked — good job, human.")    
     st.write("This is a paragraph rendered by Streamlit.")
     st.write("This is a paragraph rendered by Streamlit.") 
+    st.write("This is a paragraph rendered by Streamlit.") 
